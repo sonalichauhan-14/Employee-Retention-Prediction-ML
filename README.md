@@ -1,7 +1,30 @@
-Problem Statement
-Dataset details
-EDA
-ML models
-Accuracy
-Dashboard screenshot
-How to run project
+# Employee Retention Prediction using Machine Learning
+
+## Problem Statement
+Predict whether an employee will leave the company or stay using employee data.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
+- Machine Learning
+- Power BI
+
+## Project Workflow
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Model Building
+- Model Evaluation
+- Prediction
+
+## Dataset
+- aug_train.csv
+- aug_test.csv
+
+## Dashboard
+Power BI dashboard created for employee insights.
+
+## Output
+Employee retention prediction using ML models.
