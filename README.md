@@ -25,6 +25,9 @@ Predict whether an employee will leave the company or stay using employee data.
 
 ## Dashboard
 Power BI dashboard created for employee insights.
+## Dashboard Preview
+
+![Employee Retention Dashboard](dashboard.png)
 
 ## Output
 Employee retention prediction using ML models.
